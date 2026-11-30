@@ -79,17 +79,134 @@
       "fundamentalScore": 65
     },
     {
-      "id": "9f6b78a7",
-      "ticker": "INDF",
+      "id": "d3638488",
+      "ticker": "BMRI",
       "strategy": "BSJP",
       "setup": "Strong Close + Volume",
-      "date_in": "2026-11-27",
-      "entry": 7200,
-      "sl": 7056,
-      "tp1": 7308,
-      "tp2": 7416,
+      "date_in": "2026-11-30",
+      "entry": 4130,
+      "sl": 4047,
+      "tp1": 4192,
+      "tp2": 4254,
+      "technicalScore": 100,
+      "fundamentalScore": 100
+    },
+    {
+      "id": "3266717b",
+      "ticker": "KLBF",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-30",
+      "entry": 820,
+      "sl": 793,
+      "tp1": 874,
+      "tp2": 901,
+      "technicalScore": 100,
+      "fundamentalScore": 100
+    },
+    {
+      "id": "dace0f40",
+      "ticker": "CPIN",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 2410,
+      "sl": 2362,
+      "tp1": 2446,
+      "tp2": 2482,
+      "technicalScore": 100,
+      "fundamentalScore": 100
+    },
+    {
+      "id": "53c51580",
+      "ticker": "PTBA",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 3060,
+      "sl": 2999,
+      "tp1": 3106,
+      "tp2": 3152,
       "technicalScore": 90,
+      "fundamentalScore": 100
+    },
+    {
+      "id": "6dae439f",
+      "ticker": "BBNI",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 3670,
+      "sl": 3597,
+      "tp1": 3725,
+      "tp2": 3780,
+      "technicalScore": 100,
       "fundamentalScore": 85
+    },
+    {
+      "id": "204deb26",
+      "ticker": "AMRT",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 1090,
+      "sl": 1068,
+      "tp1": 1106,
+      "tp2": 1123,
+      "technicalScore": 100,
+      "fundamentalScore": 80
+    },
+    {
+      "id": "b9276db8",
+      "ticker": "INCO",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 3700,
+      "sl": 3626,
+      "tp1": 3755,
+      "tp2": 3811,
+      "technicalScore": 100,
+      "fundamentalScore": 35
+    },
+    {
+      "id": "e3c69f49",
+      "ticker": "MDKA",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 2050,
+      "sl": 2009,
+      "tp1": 2081,
+      "tp2": 2112,
+      "technicalScore": 100,
+      "fundamentalScore": 35
+    },
+    {
+      "id": "4b8e177e",
+      "ticker": "EXCL",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-30",
+      "entry": 1855,
+      "sl": 1818,
+      "tp1": 1883,
+      "tp2": 1911,
+      "technicalScore": 90,
+      "fundamentalScore": 45
+    },
+    {
+      "id": "24e32ff3",
+      "ticker": "EXCL",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-30",
+      "entry": 1855,
+      "sl": 1758,
+      "tp1": 2049,
+      "tp2": 2145,
+      "technicalScore": 58,
+      "fundamentalScore": 45
     }
   ],
   "closed": [
@@ -4082,19 +4199,38 @@
       "hold_days": 1,
       "return_pct": 0.303,
       "outcome": "win"
+    },
+    {
+      "id": "9f6b78a7",
+      "ticker": "INDF",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-11-27",
+      "entry": 7200,
+      "sl": 7056,
+      "tp1": 7308,
+      "tp2": 7416,
+      "technicalScore": 90,
+      "fundamentalScore": 85,
+      "date_out": "2026-11-30",
+      "exit": 7200,
+      "exit_via": "open-besok",
+      "hold_days": 1,
+      "return_pct": 0.0,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 210,
-      "win_rate_pct": 43.8,
+      "trades": 211,
+      "win_rate_pct": 43.6,
       "avg_return_pct": 0.098,
       "profit_factor": 1.15
     },
     "BSJP": {
-      "trades": 172,
-      "win_rate_pct": 48.8,
-      "avg_return_pct": 0.334,
+      "trades": 173,
+      "win_rate_pct": 48.6,
+      "avg_return_pct": 0.332,
       "profit_factor": 2.46
     },
     "Swing": {
@@ -4104,5 +4240,5 @@
       "profit_factor": 0.63
     }
   },
-  "updatedAt": "2026-11-27T18:22:12.538698+00:00"
+  "updatedAt": "2026-11-30T12:23:15.906836+00:00"
 }
