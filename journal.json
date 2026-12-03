@@ -90,6 +90,19 @@
       "tp2": 2145,
       "technicalScore": 58,
       "fundamentalScore": 45
+    },
+    {
+      "id": "2b37b337",
+      "ticker": "ANTM",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-03",
+      "entry": 2800,
+      "sl": 2744,
+      "tp1": 2842,
+      "tp2": 2884,
+      "technicalScore": 100,
+      "fundamentalScore": 90
     }
   ],
   "closed": [
@@ -4294,5 +4307,5 @@
       "profit_factor": 0.61
     }
   },
-  "updatedAt": "2026-12-03T04:59:34.576495+00:00"
+  "updatedAt": "2026-12-03T10:31:40.571419+00:00"
 }
