@@ -90,19 +90,6 @@
       "tp2": 2145,
       "technicalScore": 58,
       "fundamentalScore": 45
-    },
-    {
-      "id": "2b37b337",
-      "ticker": "ANTM",
-      "strategy": "BSJP",
-      "setup": "Strong Close + Volume",
-      "date_in": "2026-12-03",
-      "entry": 2800,
-      "sl": 2744,
-      "tp1": 2842,
-      "tp2": 2884,
-      "technicalScore": 100,
-      "fundamentalScore": 90
     }
   ],
   "closed": [
@@ -4285,20 +4272,39 @@
       "hold_days": 1,
       "return_pct": 0.0,
       "outcome": "loss"
+    },
+    {
+      "id": "2b37b337",
+      "ticker": "ANTM",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-03",
+      "entry": 2800,
+      "sl": 2744,
+      "tp1": 2842,
+      "tp2": 2884,
+      "technicalScore": 100,
+      "fundamentalScore": 90,
+      "date_out": "2026-12-04",
+      "exit": 2830,
+      "exit_via": "open-besok",
+      "hold_days": 1,
+      "return_pct": 1.071,
+      "outcome": "win"
     }
   ],
   "stats": {
     "total": {
-      "trades": 220,
-      "win_rate_pct": 43.6,
-      "avg_return_pct": 0.123,
+      "trades": 221,
+      "win_rate_pct": 43.9,
+      "avg_return_pct": 0.127,
       "profit_factor": 1.19
     },
     "BSJP": {
-      "trades": 181,
-      "win_rate_pct": 48.6,
-      "avg_return_pct": 0.371,
-      "profit_factor": 2.61
+      "trades": 182,
+      "win_rate_pct": 48.9,
+      "avg_return_pct": 0.375,
+      "profit_factor": 2.64
     },
     "Swing": {
       "trades": 39,
@@ -4307,5 +4313,5 @@
       "profit_factor": 0.61
     }
   },
-  "updatedAt": "2026-12-03T10:31:40.571419+00:00"
+  "updatedAt": "2026-12-04T03:36:21.654268+00:00"
 }
