@@ -90,6 +90,19 @@
       "tp2": 2145,
       "technicalScore": 58,
       "fundamentalScore": 45
+    },
+    {
+      "id": "422fac08",
+      "ticker": "ADRO",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-12-07",
+      "entry": 2570,
+      "sl": 2482,
+      "tp1": 2746,
+      "tp2": 2833,
+      "technicalScore": 85,
+      "fundamentalScore": 60
     }
   ],
   "closed": [
@@ -4313,5 +4326,5 @@
       "profit_factor": 0.61
     }
   },
-  "updatedAt": "2026-12-04T17:16:06.007656+00:00"
+  "updatedAt": "2026-12-07T12:10:02.189256+00:00"
 }
