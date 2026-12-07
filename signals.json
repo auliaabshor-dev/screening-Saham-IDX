@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T16:58:18.164445+00:00",
-  "session": "sore",
+  "generatedAt": "2026-12-07T22:03:02.538591+00:00",
+  "session": "pagi",
   "signals": [
     {
       "ticker": "ADRO",
@@ -16,7 +16,7 @@
       "strategy": "Swing",
       "setup": "Breakout",
       "status": "aktif",
-      "notes": "Breakout swing high dengan volume. Backtest: PF 1.69, +1.73%/trade — TARGET UTAMA TP2 (3R), bukan TP1. PER 6.5x. ROE 14.2%."
+      "notes": "Breakout swing high dengan volume. Backtest: PF 1.69, +1.73%/trade — TARGET UTAMA TP2 (3R), bukan TP1. PER 6.2x. ROE 14.2%."
     },
     {
       "ticker": "BMRI",
@@ -48,7 +48,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.5x. ROE 21.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.4x. ROE 21.2%."
     },
     {
       "ticker": "BBRI",
@@ -67,20 +67,36 @@
       "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 7.3x. ROE 18.7%."
     },
     {
-      "ticker": "SMGR",
-      "name": "PT Semen Indonesia (Persero) Tbk",
+      "ticker": "ANTM",
+      "name": "PT Antam (Persero) Tbk",
       "sector": "Basic Materials",
-      "price": 1580,
-      "entry": 1580,
-      "sl": 1548,
-      "tp1": 1604,
-      "tp2": 1627,
-      "technicalScore": 75,
-      "fundamentalScore": 60,
-      "strategy": "BSJP",
-      "setup": "Strong Close",
+      "price": 2800,
+      "entry": 2800,
+      "sl": 2758,
+      "tp1": 2856,
+      "tp2": 2898,
+      "technicalScore": 45,
+      "fundamentalScore": 90,
+      "strategy": "BPJS",
+      "setup": "Gap Up Lanjutan",
       "status": "pantau",
-      "notes": "Strong Close — strong close TANPA volume di atas rata-rata. Statistik lebih lemah, pantau saja."
+      "notes": "Gap Up Lanjutan — PANTAU SAJA: strategi ini gagal backtest (PF 0.59; versi ORB pun tidak melampaui fee). Untuk observasi."
+    },
+    {
+      "ticker": "CPIN",
+      "name": "PT Charoen Pokphand Indonesia Tbk",
+      "sector": "Consumer Defensive",
+      "price": 2300,
+      "entry": 2300,
+      "sl": 2266,
+      "tp1": 2346,
+      "tp2": 2380,
+      "technicalScore": 35,
+      "fundamentalScore": 100,
+      "strategy": "BPJS",
+      "setup": "Gap Up Lanjutan",
+      "status": "pantau",
+      "notes": "Gap Up Lanjutan — PANTAU SAJA: strategi ini gagal backtest (PF 0.59; versi ORB pun tidak melampaui fee). Untuk observasi."
     },
     {
       "ticker": "PGAS",
@@ -179,6 +195,22 @@
       "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 5.1x. ROE 21.8%."
     },
     {
+      "ticker": "SMGR",
+      "name": "PT Semen Indonesia (Persero) Tbk",
+      "sector": "Basic Materials",
+      "price": 1580,
+      "entry": 1580,
+      "sl": 1540,
+      "tp1": 1612,
+      "tp2": 1635,
+      "technicalScore": 55,
+      "fundamentalScore": 60,
+      "strategy": "BPJS",
+      "setup": "Breakout High Kemarin",
+      "status": "pantau",
+      "notes": "Breakout High Kemarin — PANTAU SAJA: strategi ini gagal backtest (PF 0.59; versi ORB pun tidak melampaui fee). Untuk observasi."
+    },
+    {
       "ticker": "PTBA",
       "name": "PT Bukit Asam (Persero) Tbk",
       "sector": "Energy",
@@ -192,7 +224,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.9x. ROE 24.9%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.0x. ROE 24.9%."
     },
     {
       "ticker": "ANTM",
@@ -305,6 +337,38 @@
       "setup": "Konsolidasi",
       "status": "pantau",
       "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.7x. ROE 16.3%."
+    },
+    {
+      "ticker": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Basic Materials",
+      "price": 2030,
+      "entry": 2030,
+      "sl": 2000,
+      "tp1": 2071,
+      "tp2": 2101,
+      "technicalScore": 45,
+      "fundamentalScore": 35,
+      "strategy": "BPJS",
+      "setup": "Gap Up Lanjutan",
+      "status": "pantau",
+      "notes": "Gap Up Lanjutan — PANTAU SAJA: strategi ini gagal backtest (PF 0.59; versi ORB pun tidak melampaui fee). Untuk observasi."
+    },
+    {
+      "ticker": "EXCL",
+      "name": "PT XLSMART Telecom Sejahtera Tbk",
+      "sector": "Communication Services",
+      "price": 1870,
+      "entry": 1870,
+      "sl": 1830,
+      "tp1": 1907,
+      "tp2": 1935,
+      "technicalScore": 40,
+      "fundamentalScore": 25,
+      "strategy": "BPJS",
+      "setup": "Breakout High Kemarin",
+      "status": "pantau",
+      "notes": "Breakout High Kemarin — PANTAU SAJA: strategi ini gagal backtest (PF 0.59; versi ORB pun tidak melampaui fee). Untuk observasi."
     },
     {
       "ticker": "INCO",
