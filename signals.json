@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:10:00.813898+00:00",
+  "generatedAt": "2026-12-07T16:58:18.164445+00:00",
   "session": "sore",
   "signals": [
     {
@@ -16,7 +16,7 @@
       "strategy": "Swing",
       "setup": "Breakout",
       "status": "aktif",
-      "notes": "Breakout swing high dengan volume. Backtest: PF 1.69, +1.73%/trade — TARGET UTAMA TP2 (3R), bukan TP1. PER 6.2x. ROE 14.2%."
+      "notes": "Breakout swing high dengan volume. Backtest: PF 1.69, +1.73%/trade — TARGET UTAMA TP2 (3R), bukan TP1. PER 6.5x. ROE 14.2%."
     },
     {
       "ticker": "BMRI",
@@ -48,7 +48,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.4x. ROE 21.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.5x. ROE 21.2%."
     },
     {
       "ticker": "BBRI",
@@ -192,7 +192,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.0x. ROE 24.9%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.9x. ROE 24.9%."
     },
     {
       "ticker": "ANTM",
