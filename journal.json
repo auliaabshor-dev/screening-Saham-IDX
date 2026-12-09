@@ -92,45 +92,6 @@
       "fundamentalScore": 45
     },
     {
-      "id": "422fac08",
-      "ticker": "ADRO",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-12-07",
-      "entry": 2570,
-      "sl": 2482,
-      "tp1": 2746,
-      "tp2": 2833,
-      "technicalScore": 85,
-      "fundamentalScore": 60
-    },
-    {
-      "id": "a4e14ac0",
-      "ticker": "PGAS",
-      "strategy": "BSJP",
-      "setup": "Strong Close + Volume",
-      "date_in": "2026-12-08",
-      "entry": 1625,
-      "sl": 1592,
-      "tp1": 1649,
-      "tp2": 1674,
-      "technicalScore": 100,
-      "fundamentalScore": 60
-    },
-    {
-      "id": "62adcd8d",
-      "ticker": "ADRO",
-      "strategy": "BSJP",
-      "setup": "Strong Close + Volume",
-      "date_in": "2026-12-08",
-      "entry": 2590,
-      "sl": 2538,
-      "tp1": 2629,
-      "tp2": 2668,
-      "technicalScore": 100,
-      "fundamentalScore": 60
-    },
-    {
       "id": "a6853666",
       "ticker": "PGAS",
       "strategy": "Swing",
@@ -4343,27 +4304,84 @@
       "hold_days": 1,
       "return_pct": 1.071,
       "outcome": "win"
+    },
+    {
+      "id": "422fac08",
+      "ticker": "ADRO",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-12-07",
+      "entry": 2570,
+      "sl": 2482,
+      "tp1": 2746,
+      "tp2": 2833,
+      "technicalScore": 85,
+      "fundamentalScore": 60,
+      "date_out": "2026-12-09",
+      "exit": 2410,
+      "exit_via": "gap-sl",
+      "hold_days": 2,
+      "return_pct": -6.226,
+      "outcome": "loss"
+    },
+    {
+      "id": "a4e14ac0",
+      "ticker": "PGAS",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-08",
+      "entry": 1625,
+      "sl": 1592,
+      "tp1": 1649,
+      "tp2": 1674,
+      "technicalScore": 100,
+      "fundamentalScore": 60,
+      "date_out": "2026-12-09",
+      "exit": 1625,
+      "exit_via": "open-besok",
+      "hold_days": 1,
+      "return_pct": 0.0,
+      "outcome": "loss"
+    },
+    {
+      "id": "62adcd8d",
+      "ticker": "ADRO",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-08",
+      "entry": 2590,
+      "sl": 2538,
+      "tp1": 2629,
+      "tp2": 2668,
+      "technicalScore": 100,
+      "fundamentalScore": 60,
+      "date_out": "2026-12-09",
+      "exit": 2410,
+      "exit_via": "open-besok",
+      "hold_days": 1,
+      "return_pct": -6.95,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 221,
-      "win_rate_pct": 43.9,
-      "avg_return_pct": 0.127,
-      "profit_factor": 1.19
+      "trades": 224,
+      "win_rate_pct": 43.3,
+      "avg_return_pct": 0.067,
+      "profit_factor": 1.09
     },
     "BSJP": {
-      "trades": 182,
-      "win_rate_pct": 48.9,
-      "avg_return_pct": 0.375,
-      "profit_factor": 2.64
+      "trades": 184,
+      "win_rate_pct": 48.4,
+      "avg_return_pct": 0.333,
+      "profit_factor": 2.26
     },
     "Swing": {
-      "trades": 39,
-      "win_rate_pct": 20.5,
-      "avg_return_pct": -1.028,
-      "profit_factor": 0.61
+      "trades": 40,
+      "win_rate_pct": 20.0,
+      "avg_return_pct": -1.158,
+      "profit_factor": 0.58
     }
   },
-  "updatedAt": "2026-12-08T20:44:11.030425+00:00"
+  "updatedAt": "2026-12-09T15:32:25.364761+00:00"
 }
