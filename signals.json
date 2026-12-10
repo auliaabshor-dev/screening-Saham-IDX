@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:38:07.440413+00:00",
+  "generatedAt": "2026-12-10T17:19:20.329951+00:00",
   "session": "pagi",
   "signals": [
     {
@@ -16,7 +16,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 6.1x. ROE 13.1%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 6.3x. ROE 13.1%."
     },
     {
       "ticker": "BBNI",
@@ -48,7 +48,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.2x. ROE 18.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.1x. ROE 18.7%."
     },
     {
       "ticker": "BMRI",
@@ -112,7 +112,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.2x. ROE 21.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.5x. ROE 21.2%."
     },
     {
       "ticker": "ASII",
@@ -128,7 +128,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.5x. ROE 11.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.6x. ROE 11.6%."
     },
     {
       "ticker": "ANTM",
@@ -144,7 +144,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.5x. ROE 28.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.4x. ROE 28.7%."
     },
     {
       "ticker": "ICBP",
@@ -208,7 +208,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 8.4x. ROE 11.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 8.3x. ROE 11.2%."
     },
     {
       "ticker": "PTBA",
@@ -224,7 +224,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.8x. ROE 24.9%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.9x. ROE 24.9%."
     },
     {
       "ticker": "UNVR",
@@ -240,7 +240,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 17.0x. ROE 102.0%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 17.3x. ROE 102.0%."
     },
     {
       "ticker": "SMGR",
@@ -272,7 +272,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.8x. ROE 16.3%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.9x. ROE 16.3%."
     },
     {
       "ticker": "ADRO",
@@ -288,7 +288,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.1x. ROE 14.2%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.0x. ROE 14.2%."
     },
     {
       "ticker": "EXCL",
@@ -320,7 +320,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 52.3x. ROE 12.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 52.2x. ROE 12.6%."
     },
     {
       "ticker": "INCO",
@@ -336,7 +336,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.8x. ROE 6.1%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 13.0x. ROE 6.1%."
     }
   ]
 }
