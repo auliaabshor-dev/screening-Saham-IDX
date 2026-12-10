@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:19:20.329951+00:00",
+  "generatedAt": "2026-12-10T20:52:06.729797+00:00",
   "session": "pagi",
   "signals": [
     {
@@ -112,7 +112,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.5x. ROE 21.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.3x. ROE 21.2%."
     },
     {
       "ticker": "ASII",
@@ -224,7 +224,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.9x. ROE 24.9%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.0x. ROE 24.9%."
     },
     {
       "ticker": "UNVR",
@@ -288,7 +288,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.0x. ROE 14.2%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.7x. ROE 14.2%."
     },
     {
       "ticker": "EXCL",
