@@ -53,19 +53,6 @@
       "fundamentalScore": 85
     },
     {
-      "id": "965b3317",
-      "ticker": "BMRI",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-11-24",
-      "entry": 3990,
-      "sl": 3861,
-      "tp1": 4248,
-      "tp2": 4376,
-      "technicalScore": 70,
-      "fundamentalScore": 100
-    },
-    {
       "id": "9afc7ed3",
       "ticker": "UNVR",
       "strategy": "Swing",
@@ -4361,14 +4348,33 @@
       "hold_days": 1,
       "return_pct": -6.95,
       "outcome": "loss"
+    },
+    {
+      "id": "965b3317",
+      "ticker": "BMRI",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-24",
+      "entry": 3990,
+      "sl": 3861,
+      "tp1": 4248,
+      "tp2": 4376,
+      "technicalScore": 70,
+      "fundamentalScore": 100,
+      "date_out": "2026-12-10",
+      "exit": 3861,
+      "exit_via": "sl",
+      "hold_days": 12,
+      "return_pct": -3.233,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 224,
-      "win_rate_pct": 43.3,
-      "avg_return_pct": 0.067,
-      "profit_factor": 1.09
+      "trades": 225,
+      "win_rate_pct": 43.1,
+      "avg_return_pct": 0.052,
+      "profit_factor": 1.07
     },
     "BSJP": {
       "trades": 184,
@@ -4377,11 +4383,11 @@
       "profit_factor": 2.26
     },
     "Swing": {
-      "trades": 40,
-      "win_rate_pct": 20.0,
-      "avg_return_pct": -1.158,
-      "profit_factor": 0.58
+      "trades": 41,
+      "win_rate_pct": 19.5,
+      "avg_return_pct": -1.209,
+      "profit_factor": 0.56
     }
   },
-  "updatedAt": "2026-12-10T20:52:09.120901+00:00"
+  "updatedAt": "2026-12-11T01:50:05.012986+00:00"
 }
