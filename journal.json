@@ -1,19 +1,6 @@
 {
   "open": [
     {
-      "id": "f2c5476d",
-      "ticker": "BBNI",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-11-13",
-      "entry": 3530,
-      "sl": 3438,
-      "tp1": 3715,
-      "tp2": 3807,
-      "technicalScore": 67,
-      "fundamentalScore": 85
-    },
-    {
       "id": "a1d5368a",
       "ticker": "BBCA",
       "strategy": "Swing",
@@ -4367,14 +4354,33 @@
       "hold_days": 12,
       "return_pct": -3.233,
       "outcome": "loss"
+    },
+    {
+      "id": "f2c5476d",
+      "ticker": "BBNI",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-13",
+      "entry": 3530,
+      "sl": 3438,
+      "tp1": 3715,
+      "tp2": 3807,
+      "technicalScore": 67,
+      "fundamentalScore": 85,
+      "date_out": "2026-12-11",
+      "exit": 3438,
+      "exit_via": "sl",
+      "hold_days": 20,
+      "return_pct": -2.606,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 225,
-      "win_rate_pct": 43.1,
-      "avg_return_pct": 0.052,
-      "profit_factor": 1.07
+      "trades": 226,
+      "win_rate_pct": 42.9,
+      "avg_return_pct": 0.04,
+      "profit_factor": 1.06
     },
     "BSJP": {
       "trades": 184,
@@ -4383,11 +4389,11 @@
       "profit_factor": 2.26
     },
     "Swing": {
-      "trades": 41,
-      "win_rate_pct": 19.5,
-      "avg_return_pct": -1.209,
-      "profit_factor": 0.56
+      "trades": 42,
+      "win_rate_pct": 19.0,
+      "avg_return_pct": -1.242,
+      "profit_factor": 0.55
     }
   },
-  "updatedAt": "2026-12-11T18:42:32.888008+00:00"
+  "updatedAt": "2026-12-11T21:56:56.441914+00:00"
 }
