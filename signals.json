@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:56:54.662780+00:00",
+  "generatedAt": "2026-12-12T01:47:16.927348+00:00",
   "session": "pagi",
   "signals": [
     {
@@ -32,7 +32,7 @@
       "strategy": "Swing",
       "setup": "Demand Zone Bounce",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 5.5x. ROE 21.8%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 5.7x. ROE 21.8%."
     },
     {
       "ticker": "KLBF",
@@ -80,7 +80,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.9x. ROE 18.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.1x. ROE 18.7%."
     },
     {
       "ticker": "ASII",
@@ -96,7 +96,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.4x. ROE 11.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.6x. ROE 11.6%."
     },
     {
       "ticker": "ANTM",
@@ -112,7 +112,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.3x. ROE 28.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.4x. ROE 28.7%."
     },
     {
       "ticker": "ICBP",
@@ -128,7 +128,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 10.1x. ROE 13.5%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 10.2x. ROE 13.5%."
     },
     {
       "ticker": "AMRT",
@@ -256,7 +256,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 16.7x. ROE 1.0%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 17.1x. ROE 1.0%."
     },
     {
       "ticker": "ADRO",
@@ -304,7 +304,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.7x. ROE 6.1%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 13.0x. ROE 6.1%."
     },
     {
       "ticker": "MDKA",
