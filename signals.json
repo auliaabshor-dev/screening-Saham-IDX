@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:47:16.927348+00:00",
+  "generatedAt": "2026-12-14T18:00:18.434402+00:00",
   "session": "pagi",
   "signals": [
     {
@@ -32,7 +32,7 @@
       "strategy": "Swing",
       "setup": "Demand Zone Bounce",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 5.7x. ROE 21.8%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 5.5x. ROE 21.8%."
     },
     {
       "ticker": "KLBF",
@@ -48,7 +48,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 9.5x. ROE 15.1%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 9.6x. ROE 15.1%."
     },
     {
       "ticker": "BBCA",
@@ -64,7 +64,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.2x. ROE 21.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.0x. ROE 21.2%."
     },
     {
       "ticker": "BBRI",
@@ -80,7 +80,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.1x. ROE 18.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.8x. ROE 18.7%."
     },
     {
       "ticker": "ASII",
@@ -96,7 +96,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.6x. ROE 11.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.4x. ROE 11.6%."
     },
     {
       "ticker": "ANTM",
@@ -112,7 +112,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.4x. ROE 28.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.1x. ROE 28.7%."
     },
     {
       "ticker": "ICBP",
@@ -144,7 +144,7 @@
       "strategy": "Swing",
       "setup": "Demand Zone Bounce",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 12.3x. ROE 19.4%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 12.4x. ROE 19.4%."
     },
     {
       "ticker": "PGAS",
@@ -176,7 +176,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.7x. ROE 24.9%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.8x. ROE 24.9%."
     },
     {
       "ticker": "CPIN",
@@ -198,17 +198,17 @@
       "ticker": "UNVR",
       "name": "PT Unilever Indonesia Tbk",
       "sector": "Consumer Defensive",
-      "price": 1565,
-      "entry": 1565,
-      "sl": 1487,
-      "tp1": 1722,
-      "tp2": 1800,
+      "price": 1505,
+      "entry": 1505,
+      "sl": 1430,
+      "tp1": 1656,
+      "tp2": 1731,
       "technicalScore": 34,
       "fundamentalScore": 65,
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 16.9x. ROE 102.0%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 16.5x. ROE 102.0%."
     },
     {
       "ticker": "BBNI",
@@ -240,7 +240,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.8x. ROE 16.3%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 13.2x. ROE 16.3%."
     },
     {
       "ticker": "SMGR",
@@ -256,7 +256,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 17.1x. ROE 1.0%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 16.8x. ROE 1.0%."
     },
     {
       "ticker": "ADRO",
@@ -272,7 +272,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.0x. ROE 14.2%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 5.9x. ROE 14.2%."
     },
     {
       "ticker": "EXCL",
@@ -304,7 +304,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 13.0x. ROE 6.1%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.6x. ROE 6.1%."
     },
     {
       "ticker": "MDKA",
@@ -320,7 +320,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 51.8x. ROE 12.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 49.5x. ROE 12.6%."
     }
   ]
 }

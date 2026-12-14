@@ -40,19 +40,6 @@
       "fundamentalScore": 85
     },
     {
-      "id": "9afc7ed3",
-      "ticker": "UNVR",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-11-25",
-      "entry": 1615,
-      "sl": 1551,
-      "tp1": 1742,
-      "tp2": 1806,
-      "technicalScore": 78,
-      "fundamentalScore": 65
-    },
-    {
       "id": "24e32ff3",
       "ticker": "EXCL",
       "strategy": "Swing",
@@ -4373,14 +4360,33 @@
       "hold_days": 20,
       "return_pct": -2.606,
       "outcome": "loss"
+    },
+    {
+      "id": "9afc7ed3",
+      "ticker": "UNVR",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-25",
+      "entry": 1615,
+      "sl": 1551,
+      "tp1": 1742,
+      "tp2": 1806,
+      "technicalScore": 78,
+      "fundamentalScore": 65,
+      "date_out": "2026-11-26",
+      "exit": 1551,
+      "exit_via": "sl",
+      "hold_days": 1,
+      "return_pct": -3.963,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 226,
-      "win_rate_pct": 42.9,
-      "avg_return_pct": 0.04,
-      "profit_factor": 1.06
+      "trades": 227,
+      "win_rate_pct": 42.7,
+      "avg_return_pct": 0.023,
+      "profit_factor": 1.03
     },
     "BSJP": {
       "trades": 184,
@@ -4389,11 +4395,11 @@
       "profit_factor": 2.26
     },
     "Swing": {
-      "trades": 42,
-      "win_rate_pct": 19.0,
-      "avg_return_pct": -1.242,
-      "profit_factor": 0.55
+      "trades": 43,
+      "win_rate_pct": 18.6,
+      "avg_return_pct": -1.305,
+      "profit_factor": 0.53
     }
   },
-  "updatedAt": "2026-12-12T01:47:18.108880+00:00"
+  "updatedAt": "2026-12-14T18:00:19.656445+00:00"
 }
