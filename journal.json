@@ -51,19 +51,6 @@
       "tp2": 2145,
       "technicalScore": 58,
       "fundamentalScore": 45
-    },
-    {
-      "id": "a6853666",
-      "ticker": "PGAS",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-12-08",
-      "entry": 1625,
-      "sl": 1546,
-      "tp1": 1782,
-      "tp2": 1861,
-      "technicalScore": 89,
-      "fundamentalScore": 60
     }
   ],
   "closed": [
@@ -4379,14 +4366,33 @@
       "hold_days": 1,
       "return_pct": -3.963,
       "outcome": "loss"
+    },
+    {
+      "id": "a6853666",
+      "ticker": "PGAS",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-12-08",
+      "entry": 1625,
+      "sl": 1546,
+      "tp1": 1782,
+      "tp2": 1861,
+      "technicalScore": 89,
+      "fundamentalScore": 60,
+      "date_out": "2026-12-15",
+      "exit": 1546,
+      "exit_via": "sl",
+      "hold_days": 5,
+      "return_pct": -4.862,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 227,
-      "win_rate_pct": 42.7,
-      "avg_return_pct": 0.023,
-      "profit_factor": 1.03
+      "trades": 228,
+      "win_rate_pct": 42.5,
+      "avg_return_pct": 0.001,
+      "profit_factor": 1.0
     },
     "BSJP": {
       "trades": 184,
@@ -4395,11 +4401,11 @@
       "profit_factor": 2.26
     },
     "Swing": {
-      "trades": 43,
-      "win_rate_pct": 18.6,
-      "avg_return_pct": -1.305,
-      "profit_factor": 0.53
+      "trades": 44,
+      "win_rate_pct": 18.2,
+      "avg_return_pct": -1.386,
+      "profit_factor": 0.51
     }
   },
-  "updatedAt": "2026-12-14T22:36:08.504551+00:00"
+  "updatedAt": "2026-12-15T05:30:12.182217+00:00"
 }
