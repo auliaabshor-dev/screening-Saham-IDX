@@ -38,6 +38,19 @@
       "tp2": 2145,
       "technicalScore": 58,
       "fundamentalScore": 45
+    },
+    {
+      "id": "6f52643c",
+      "ticker": "BBNI",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-16",
+      "entry": 3290,
+      "sl": 3224,
+      "tp1": 3339,
+      "tp2": 3389,
+      "technicalScore": 65,
+      "fundamentalScore": 85
     }
   ],
   "closed": [
@@ -4413,5 +4426,5 @@
       "profit_factor": 0.51
     }
   },
-  "updatedAt": "2026-12-16T03:52:10.864100+00:00"
+  "updatedAt": "2026-12-16T13:45:51.170623+00:00"
 }
