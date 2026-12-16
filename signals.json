@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:45:50.015227+00:00",
+  "generatedAt": "2026-12-16T15:57:56.288682+00:00",
   "session": "sore",
   "signals": [
     {
@@ -240,7 +240,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 11.8x. ROE 21.2%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 11.7x. ROE 21.2%."
     },
     {
       "ticker": "UNVR",
@@ -323,6 +323,22 @@
       "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 15.9x. ROE 1.0%."
     },
     {
+      "ticker": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Basic Materials",
+      "price": 1810,
+      "entry": 1810,
+      "sl": 1720,
+      "tp1": 1991,
+      "tp2": 2082,
+      "technicalScore": 0,
+      "fundamentalScore": 40,
+      "strategy": "Swing",
+      "setup": "Konsolidasi",
+      "status": "pantau",
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 19.8x. ROE 12.6%."
+    },
+    {
       "ticker": "INCO",
       "name": "PT Vale Indonesia Tbk",
       "sector": "Basic Materials",
@@ -337,22 +353,6 @@
       "setup": "Konsolidasi",
       "status": "pantau",
       "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.3x. ROE 6.1%."
-    },
-    {
-      "ticker": "MDKA",
-      "name": "PT Merdeka Copper Gold Tbk",
-      "sector": "Basic Materials",
-      "price": 1810,
-      "entry": 1810,
-      "sl": 1720,
-      "tp1": 1991,
-      "tp2": 2082,
-      "technicalScore": 0,
-      "fundamentalScore": 35,
-      "strategy": "Swing",
-      "setup": "Konsolidasi",
-      "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 47.5x. ROE 12.6%."
     },
     {
       "ticker": "EXCL",
