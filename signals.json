@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:11:58.425663+00:00",
+  "generatedAt": "2026-12-16T01:09:04.642284+00:00",
   "session": "pagi",
   "signals": [
     {
@@ -51,22 +51,6 @@
       "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 9.2x. ROE 15.1%."
     },
     {
-      "ticker": "ICBP",
-      "name": "PT Indofood CBP Sukses Makmur Tbk",
-      "sector": "Consumer Defensive",
-      "price": 7000,
-      "entry": 7000,
-      "sl": 6713,
-      "tp1": 7574,
-      "tp2": 7861,
-      "technicalScore": 65,
-      "fundamentalScore": 85,
-      "strategy": "Swing",
-      "setup": "Demand Zone Bounce",
-      "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 9.9x. ROE 13.5%."
-    },
-    {
       "ticker": "BMRI",
       "name": "PT Bank Mandiri (Persero) Tbk",
       "sector": "Financial Services",
@@ -81,6 +65,22 @@
       "setup": "Breakout High Kemarin",
       "status": "pantau",
       "notes": "Breakout High Kemarin — PANTAU SAJA: strategi ini gagal backtest (PF 0.59; versi ORB pun tidak melampaui fee). Untuk observasi."
+    },
+    {
+      "ticker": "ICBP",
+      "name": "PT Indofood CBP Sukses Makmur Tbk",
+      "sector": "Consumer Defensive",
+      "price": 7000,
+      "entry": 7000,
+      "sl": 6713,
+      "tp1": 7574,
+      "tp2": 7861,
+      "technicalScore": 65,
+      "fundamentalScore": 75,
+      "strategy": "Swing",
+      "setup": "Demand Zone Bounce",
+      "status": "pantau",
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 10.2x. ROE 13.5%."
     },
     {
       "ticker": "BMRI",
@@ -112,7 +112,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.9x. ROE 18.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 6.8x. ROE 18.7%."
     },
     {
       "ticker": "BBNI",
@@ -176,7 +176,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.5x. ROE 11.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.4x. ROE 11.6%."
     },
     {
       "ticker": "BBCA",
@@ -256,7 +256,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 11.7x. ROE 19.4%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.4x. ROE 19.4%."
     },
     {
       "ticker": "ADRO",
@@ -288,7 +288,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.0x. ROE 28.7%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 7.1x. ROE 28.7%."
     },
     {
       "ticker": "SMGR",
@@ -304,7 +304,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 16.2x. ROE 1.0%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 16.8x. ROE 1.0%."
     },
     {
       "ticker": "EXCL",
@@ -336,7 +336,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.5x. ROE 6.1%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.6x. ROE 6.1%."
     },
     {
       "ticker": "MDKA",
