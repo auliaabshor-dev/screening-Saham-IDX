@@ -25,32 +25,6 @@
       "tp2": 7793,
       "technicalScore": 100,
       "fundamentalScore": 85
-    },
-    {
-      "id": "24e32ff3",
-      "ticker": "EXCL",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-11-30",
-      "entry": 1855,
-      "sl": 1758,
-      "tp1": 2049,
-      "tp2": 2145,
-      "technicalScore": 58,
-      "fundamentalScore": 45
-    },
-    {
-      "id": "6f52643c",
-      "ticker": "BBNI",
-      "strategy": "BSJP",
-      "setup": "Strong Close + Volume",
-      "date_in": "2026-12-16",
-      "entry": 3290,
-      "sl": 3224,
-      "tp1": 3339,
-      "tp2": 3389,
-      "technicalScore": 65,
-      "fundamentalScore": 85
     }
   ],
   "closed": [
@@ -4404,27 +4378,65 @@
       "hold_days": 20,
       "return_pct": -0.87,
       "outcome": "loss"
+    },
+    {
+      "id": "24e32ff3",
+      "ticker": "EXCL",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-30",
+      "entry": 1855,
+      "sl": 1758,
+      "tp1": 2049,
+      "tp2": 2145,
+      "technicalScore": 58,
+      "fundamentalScore": 45,
+      "date_out": "2026-12-17",
+      "exit": 1758,
+      "exit_via": "sl",
+      "hold_days": 13,
+      "return_pct": -5.229,
+      "outcome": "loss"
+    },
+    {
+      "id": "6f52643c",
+      "ticker": "BBNI",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-16",
+      "entry": 3290,
+      "sl": 3224,
+      "tp1": 3339,
+      "tp2": 3389,
+      "technicalScore": 65,
+      "fundamentalScore": 85,
+      "date_out": "2026-12-17",
+      "exit": 3280,
+      "exit_via": "open-besok",
+      "hold_days": 1,
+      "return_pct": -0.304,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 229,
-      "win_rate_pct": 42.4,
-      "avg_return_pct": -0.003,
-      "profit_factor": 1.0
+      "trades": 231,
+      "win_rate_pct": 42.0,
+      "avg_return_pct": -0.027,
+      "profit_factor": 0.97
     },
     "BSJP": {
-      "trades": 184,
-      "win_rate_pct": 48.4,
-      "avg_return_pct": 0.333,
-      "profit_factor": 2.26
+      "trades": 185,
+      "win_rate_pct": 48.1,
+      "avg_return_pct": 0.33,
+      "profit_factor": 2.24
     },
     "Swing": {
-      "trades": 45,
-      "win_rate_pct": 17.8,
-      "avg_return_pct": -1.375,
-      "profit_factor": 0.51
+      "trades": 46,
+      "win_rate_pct": 17.4,
+      "avg_return_pct": -1.459,
+      "profit_factor": 0.49
     }
   },
-  "updatedAt": "2026-12-16T19:04:10.982143+00:00"
+  "updatedAt": "2026-12-17T08:54:55.024891+00:00"
 }
