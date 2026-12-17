@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:40:03.023454+00:00",
+  "generatedAt": "2026-12-17T15:17:19.119260+00:00",
   "session": "sore",
   "signals": [
     {
@@ -240,7 +240,7 @@
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 11.4x. ROE 21.2%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 11.6x. ROE 21.2%."
     },
     {
       "ticker": "UNVR",
@@ -257,22 +257,6 @@
       "setup": "Demand Zone Bounce",
       "status": "pantau",
       "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 15.8x. ROE 102.0%."
-    },
-    {
-      "ticker": "MDKA",
-      "name": "PT Merdeka Copper Gold Tbk",
-      "sector": "Basic Materials",
-      "price": 1870,
-      "entry": 1870,
-      "sl": 1833,
-      "tp1": 1898,
-      "tp2": 1926,
-      "technicalScore": 60,
-      "fundamentalScore": 40,
-      "strategy": "BSJP",
-      "setup": "Strong Close",
-      "status": "pantau",
-      "notes": "Strong Close — strong close TANPA volume di atas rata-rata. Statistik lebih lemah, pantau saja."
     },
     {
       "ticker": "CPIN",
@@ -323,6 +307,22 @@
       "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.79; versi dengan konfirmasi pun PF 0.54). Untuk observasi. PER 5.9x. ROE 14.2%."
     },
     {
+      "ticker": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Basic Materials",
+      "price": 1870,
+      "entry": 1870,
+      "sl": 1833,
+      "tp1": 1898,
+      "tp2": 1926,
+      "technicalScore": 60,
+      "fundamentalScore": 35,
+      "strategy": "BSJP",
+      "setup": "Strong Close",
+      "status": "pantau",
+      "notes": "Strong Close — strong close TANPA volume di atas rata-rata. Statistik lebih lemah, pantau saja."
+    },
+    {
       "ticker": "SMGR",
       "name": "PT Semen Indonesia (Persero) Tbk",
       "sector": "Basic Materials",
@@ -355,22 +355,6 @@
       "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). ROE -11.3%."
     },
     {
-      "ticker": "MDKA",
-      "name": "PT Merdeka Copper Gold Tbk",
-      "sector": "Basic Materials",
-      "price": 1870,
-      "entry": 1870,
-      "sl": 1776,
-      "tp1": 2057,
-      "tp2": 2150,
-      "technicalScore": 0,
-      "fundamentalScore": 40,
-      "strategy": "Swing",
-      "setup": "Konsolidasi",
-      "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 20.5x. ROE 12.6%."
-    },
-    {
       "ticker": "INCO",
       "name": "PT Vale Indonesia Tbk",
       "sector": "Basic Materials",
@@ -385,6 +369,22 @@
       "setup": "Konsolidasi",
       "status": "pantau",
       "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 12.4x. ROE 6.1%."
+    },
+    {
+      "ticker": "MDKA",
+      "name": "PT Merdeka Copper Gold Tbk",
+      "sector": "Basic Materials",
+      "price": 1870,
+      "entry": 1870,
+      "sl": 1776,
+      "tp1": 2057,
+      "tp2": 2150,
+      "technicalScore": 0,
+      "fundamentalScore": 35,
+      "strategy": "Swing",
+      "setup": "Konsolidasi",
+      "status": "pantau",
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 49.1x. ROE 12.6%."
     }
   ]
 }
