@@ -1,19 +1,6 @@
 {
   "open": [
     {
-      "id": "a09ff709",
-      "ticker": "ASII",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-11-20",
-      "entry": 5300,
-      "sl": 4925,
-      "tp1": 6050,
-      "tp2": 6425,
-      "technicalScore": 76,
-      "fundamentalScore": 85
-    },
-    {
       "id": "9a73d9ef",
       "ticker": "INDF",
       "strategy": "Swing",
@@ -4416,14 +4403,33 @@
       "hold_days": 1,
       "return_pct": -0.304,
       "outcome": "loss"
+    },
+    {
+      "id": "a09ff709",
+      "ticker": "ASII",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-20",
+      "entry": 5300,
+      "sl": 4925,
+      "tp1": 6050,
+      "tp2": 6425,
+      "technicalScore": 76,
+      "fundamentalScore": 85,
+      "date_out": "2026-12-18",
+      "exit": 5600,
+      "exit_via": "timeout",
+      "hold_days": 20,
+      "return_pct": 5.66,
+      "outcome": "win"
     }
   ],
   "stats": {
     "total": {
-      "trades": 231,
-      "win_rate_pct": 42.0,
-      "avg_return_pct": -0.027,
-      "profit_factor": 0.97
+      "trades": 232,
+      "win_rate_pct": 42.2,
+      "avg_return_pct": -0.002,
+      "profit_factor": 1.0
     },
     "BSJP": {
       "trades": 185,
@@ -4432,11 +4438,11 @@
       "profit_factor": 2.24
     },
     "Swing": {
-      "trades": 46,
-      "win_rate_pct": 17.4,
-      "avg_return_pct": -1.459,
-      "profit_factor": 0.49
+      "trades": 47,
+      "win_rate_pct": 19.1,
+      "avg_return_pct": -1.307,
+      "profit_factor": 0.53
     }
   },
-  "updatedAt": "2026-12-17T15:17:19.767138+00:00"
+  "updatedAt": "2026-12-18T08:51:00.735946+00:00"
 }
