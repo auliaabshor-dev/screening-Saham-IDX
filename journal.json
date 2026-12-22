@@ -1,19 +1,6 @@
 {
   "open": [
     {
-      "id": "9a73d9ef",
-      "ticker": "INDF",
-      "strategy": "Swing",
-      "setup": "Breakout",
-      "date_in": "2026-11-24",
-      "entry": 7175,
-      "sl": 6969,
-      "tp1": 7587,
-      "tp2": 7793,
-      "technicalScore": 100,
-      "fundamentalScore": 85
-    },
-    {
       "id": "8d3ea2db",
       "ticker": "TLKM",
       "strategy": "Swing",
@@ -25,19 +12,6 @@
       "tp2": 2388,
       "technicalScore": 76,
       "fundamentalScore": 80
-    },
-    {
-      "id": "5f2fac2f",
-      "ticker": "ICBP",
-      "strategy": "BSJP",
-      "setup": "Strong Close + Volume",
-      "date_in": "2026-12-21",
-      "entry": 6850,
-      "sl": 6713,
-      "tp1": 6953,
-      "tp2": 7056,
-      "technicalScore": 75,
-      "fundamentalScore": 85
     }
   ],
   "closed": [
@@ -4562,27 +4536,65 @@
       "hold_days": 1,
       "return_pct": -0.455,
       "outcome": "loss"
+    },
+    {
+      "id": "9a73d9ef",
+      "ticker": "INDF",
+      "strategy": "Swing",
+      "setup": "Breakout",
+      "date_in": "2026-11-24",
+      "entry": 7175,
+      "sl": 6969,
+      "tp1": 7587,
+      "tp2": 7793,
+      "technicalScore": 100,
+      "fundamentalScore": 85,
+      "date_out": "2026-12-22",
+      "exit": 7250,
+      "exit_via": "timeout",
+      "hold_days": 20,
+      "return_pct": 1.045,
+      "outcome": "win"
+    },
+    {
+      "id": "5f2fac2f",
+      "ticker": "ICBP",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-21",
+      "entry": 6850,
+      "sl": 6713,
+      "tp1": 6953,
+      "tp2": 7056,
+      "technicalScore": 75,
+      "fundamentalScore": 85,
+      "date_out": "2026-12-22",
+      "exit": 6850,
+      "exit_via": "open-besok",
+      "hold_days": 1,
+      "return_pct": 0.0,
+      "outcome": "loss"
     }
   ],
   "stats": {
     "total": {
-      "trades": 238,
-      "win_rate_pct": 41.6,
-      "avg_return_pct": -0.009,
+      "trades": 240,
+      "win_rate_pct": 41.7,
+      "avg_return_pct": -0.005,
       "profit_factor": 0.99
     },
     "BSJP": {
-      "trades": 191,
-      "win_rate_pct": 47.1,
-      "avg_return_pct": 0.31,
+      "trades": 192,
+      "win_rate_pct": 46.9,
+      "avg_return_pct": 0.308,
       "profit_factor": 2.16
     },
     "Swing": {
-      "trades": 47,
-      "win_rate_pct": 19.1,
-      "avg_return_pct": -1.307,
-      "profit_factor": 0.53
+      "trades": 48,
+      "win_rate_pct": 20.8,
+      "avg_return_pct": -1.258,
+      "profit_factor": 0.54
     }
   },
-  "updatedAt": "2026-12-21T18:06:34.511277+00:00"
+  "updatedAt": "2026-12-22T09:35:31.562519+00:00"
 }
