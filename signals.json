@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:25:47.150744+00:00",
+  "generatedAt": "2026-12-24T15:51:10.582059+00:00",
   "session": "sore",
   "signals": [
     {
@@ -144,7 +144,7 @@
       "strategy": "Swing",
       "setup": "BOS Konfirmasi",
       "status": "pantau",
-      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.3x. ROE 21.2%."
+      "notes": "PANTAU SAJA: setup ini gagal backtest (PF 0.74-0.77, rata-rata hold 16 hari untuk hasil negatif). PER 12.2x. ROE 21.2%."
     },
     {
       "ticker": "TLKM",
@@ -332,11 +332,11 @@
       "tp1": 2008,
       "tp2": 2099,
       "technicalScore": 0,
-      "fundamentalScore": 35,
+      "fundamentalScore": 40,
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 47.9x. ROE 12.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 20.0x. ROE 12.6%."
     }
   ]
 }
