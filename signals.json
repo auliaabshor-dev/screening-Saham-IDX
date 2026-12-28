@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:25:55.819770+00:00",
+  "generatedAt": "2026-12-28T14:14:53.771624+00:00",
   "session": "sore",
   "signals": [
     {
@@ -428,11 +428,11 @@
       "tp1": 1980,
       "tp2": 2070,
       "technicalScore": 0,
-      "fundamentalScore": 35,
+      "fundamentalScore": 40,
       "strategy": "Swing",
       "setup": "Konsolidasi",
       "status": "pantau",
-      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 47.2x. ROE 12.6%."
+      "notes": "Belum ada konfirmasi arah — pemantauan kondisi. PER 19.7x. ROE 12.6%."
     }
   ]
 }
