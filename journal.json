@@ -1,5 +1,19 @@
 {
-  "open": [],
+  "open": [
+    {
+      "id": "befd076f",
+      "ticker": "BMRI",
+      "strategy": "BSJP",
+      "setup": "Strong Close + Volume",
+      "date_in": "2026-12-30",
+      "entry": 4040,
+      "sl": 3959,
+      "tp1": 4101,
+      "tp2": 4161,
+      "technicalScore": 90,
+      "fundamentalScore": 100
+    }
+  ],
   "closed": [
     {
       "id": "c5206a16",
@@ -4601,5 +4615,5 @@
       "profit_factor": 0.53
     }
   },
-  "updatedAt": "2026-12-29T16:42:47.932377+00:00"
+  "updatedAt": "2026-12-30T09:55:32.589279+00:00"
 }
